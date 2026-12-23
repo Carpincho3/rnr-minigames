@@ -1,0 +1,14 @@
+{
+  "last_updated": "2026-12-23T11:14:34+10:00",
+  "minecraft_version": "1.21.1",
+  "forge_version": "21.1.252",
+  "mods": [
+    {
+      "name": "Solguard",
+      "filename": "Solguard-Client-NeoForge-21.1.252-1.13.jar",
+      "download_url": "https://github.com/Carpincho3/rnr-minigames/releases/download/client-1.13/Solguard-Client-NeoForge-21.1.252-1.13.jar",
+      "size": 32099263,
+      "required": true
+    }
+  ]
+}
