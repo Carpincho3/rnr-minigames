@@ -1,6 +1,26 @@
 {
-  "version": "1.0.0",
-  "last_updated": "2026-12-23T11:14:34+10:00",
+  "version": "1.0.1",
+  "last_updated": "2026-12-24T04:02:24+10:00",
   "description": "R&R Mini-Games",
-  "config_paths": []
+  "config_paths": [
+    {
+      "id": "rnr_login",
+      "base_path": "./config",
+      "type": "specific_files",
+      "strict_mode": false,
+      "description": "RNR-Login",
+      "files": [
+        {
+          "relative_path": "rnr-login-server.txt",
+          "size": 21,
+          "hash": "8afb13e99e12eb1eaabc88dd37aba896",
+          "required": true,
+          "ignore_size": false,
+          "ignore_hash": false,
+          "description": "R&R Mini-Games",
+          "download_url": "https://raw.githubusercontent.com/Carpincho3/rnr-minigames/main/files/rnr-login-server.txt"
+        }
+      ]
+    }
+  ]
 }
