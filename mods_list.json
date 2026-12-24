@@ -1,19 +1,19 @@
 {
-  "last_updated": "2026-12-24T04:02:24+10:00",
+  "last_updated": "2026-12-24T22:11:28+10:00",
   "minecraft_version": "1.21.1",
   "forge_version": "21.1.252",
   "mods": [
     {
       "name": "Solguard",
-      "filename": "Solguard-Client-NeoForge-21.1.252-1.16.0.jar",
-      "download_url": "https://github.com/Carpincho3/rnr-minigames/releases/download/client-1.16.0/Solguard-Client-NeoForge-21.1.252-1.16.0.jar",
-      "size": 32104286,
+      "filename": "Solguard-Client-NeoForge-21.1.252-1.16.1.jar",
+      "download_url": "https://github.com/Carpincho3/rnr-minigames/releases/download/client-1.16.1/Solguard-Client-NeoForge-21.1.252-1.16.1.jar",
+      "size": 32117861,
       "required": true
     },
     {
       "name": "RNR-Login",
       "filename": "RNR-Login-1.0.0.jar",
-      "download_url": "https://github.com/Carpincho3/rnr-minigames/releases/download/client-1.16.0/RNR-Login-1.0.0.jar",
+      "download_url": "https://github.com/Carpincho3/rnr-minigames/releases/download/client-1.16.1/RNR-Login-1.0.0.jar",
       "size": 6357,
       "required": true
     }

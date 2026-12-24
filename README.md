@@ -23,9 +23,11 @@
 
 В профиле должны быть ровно одна версия Solguard и RNR-Login 1.0.0. Лаунчер устанавливает адрес сервера в `config/rnr-login-server.txt`. При подключении используйте `msk1.haku.host:25583`. Поддержка входа и магазина включается на сервере после завершения настройки.
 
-## Solguard 1.16.0
+## Solguard 1.16.1
 
-[Клиент NeoForge](https://github.com/Carpincho3/rnr-minigames/releases/download/client-1.16.0/Solguard-Client-NeoForge-21.1.252-1.16.0.jar) · [RNR-Login](https://github.com/Carpincho3/rnr-minigames/releases/download/client-1.16.0/RNR-Login-1.0.0.jar) · [Исходники клиента Solguard](https://github.com/Carpincho3/rnr-minigames/releases/download/client-1.16.0/Solguard-Client-1.16.0-source.zip) · [Контрольные суммы](SHA256SUMS)
+В меню добавлена покупка комплекта «Цветущая сакура» за 500 солгемов. Для покупки нужна активная сессия лаунчера R&R и доступный товар. Перед подтверждением клиент проверяет цену и инвентарь. При потере ответа он сверяет инвентарь без автоматического повтора оплаты.
+
+[Клиент NeoForge](https://github.com/Carpincho3/rnr-minigames/releases/download/client-1.16.1/Solguard-Client-NeoForge-21.1.252-1.16.1.jar) · [RNR-Login](https://github.com/Carpincho3/rnr-minigames/releases/download/client-1.16.1/RNR-Login-1.0.0.jar) · [Исходники клиента Solguard](https://github.com/Carpincho3/rnr-minigames/releases/download/client-1.16.1/Solguard-Client-1.16.1-source.zip) · [Контрольные суммы](SHA256SUMS)
 
 Распакуйте архив исходников и выполните `gradlew.bat -PpaperClient jar` в Windows или `sh gradlew -PpaperClient jar` в Linux и macOS с JDK 21. Результат появится в `build/libs`. Серверный плагин Paper устанавливается отдельно.
 
